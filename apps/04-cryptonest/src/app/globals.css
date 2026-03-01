@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 255, 163;
+  --background-rgb: 10, 10, 15;
+}
+
+body {
+  color: rgb(255, 255, 255);
+  background: rgb(var(--background-rgb));
+  min-height: 100vh;
+}
+
+.cyberpunk-card {
+  @apply bg-crypto-card border border-crypto-green/20 rounded-lg p-4 hover:border-crypto-green/50 transition-all duration-300;
+}
+
+.cyberpunk-text {
+  text-shadow: 0 0 10px rgba(0, 255, 163, 0.5);
+}
+
+.neon-border {
+  @apply border border-crypto-green/30;
+}

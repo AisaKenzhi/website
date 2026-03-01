@@ -1,0 +1,2 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body { background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%); min-height: 100vh; color: white; }

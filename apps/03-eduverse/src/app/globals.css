@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 255, 255, 255;
+  --background-start-rgb: 30, 10, 50;
+  --background-end-rgb: 60, 20, 100;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(to bottom, rgb(var(--background-start-rgb)), rgb(var(--background-end-rgb)));
+  min-height: 100vh;
+}
+
+.glass-card {
+  @apply bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl;
+}
+
+.xp-bar {
+  @apply h-3 bg-gray-700 rounded-full overflow-hidden;
+}
+
+.xp-fill {
+  @apply h-full bg-gradient-to-r from-game-purple via-game-pink to-game-blue transition-all duration-500;
+}
